@@ -1,0 +1,234 @@
+<!doctype html>
+<html>
+<head>
+<title>About
+</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=New+Rocker&family=Orbitron:wght@400..900&family=Permanent+Marker&family=Rubik+Gemstones&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=New+Rocker&family=Norican&family=Orbitron:wght@400..900&family=Permanent+Marker&family=Rubik+Gemstones&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+.overall{
+height:100vh;
+width:99vw;
+background:black;
+overflow:auto;
+}
+
+h1{
+text-align:center;
+height:10%;
+font-family:New Rocker;
+color:yellow;
+animation:fade 1.5s infinite linear;
+}
+
+@keyframes fade{
+0%{opacity:0;color:green;}
+100%{opacity:1;color:yellow;}
+}
+
+.container{
+height:80%;
+width:90%;
+display:flex;
+margin:0px auto;
+}
+
+.img,.right{
+height:100%;
+width:50%;
+color:yellow;
+*/border:1px solid white;*/
+}
+
+
+.img{
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+img,.left{
+height:40%;
+width:40%;
+border:5px double skyblue;
+position:absolute;  
+}
+.left{
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:1.5rem;
+font-family:Norican;
+}
+.left:hover{
+transition:2s;
+transform:translatex(-200px);
+}
+
+.right{
+line-height:1.5;
+}
+.right p{
+font-family:Oswald;
+font-size:1.2rem;
+text-align:justify;
+line-height:2;
+animation:textmovefrombottom .5s 1 linear;
+}
+@keyframes textmovefrombottom {
+from{transform:translatey(200px);}
+to{transform:translatey(0px);}
+}
+
+.rightinname{
+font-family:BBH Bartle;
+
+margin-top:20%;
+display:flex;
+
+font-size:1.2rem;
+}
+
+
+.rightinname h2:first-child{
+animation:textmove 1s 1 linear;
+}
+.rightinname h2:nth-child(2){
+animation:textmove 1.5s 1 linear;
+}
+.rightinname h2:nth-child(3){
+animation:textmove 2s 1 linear;
+}
+.rightinname h2:nth-child(4){
+animation:textmove 2.5s 1 linear;
+}
+.rightinname h2:nth-child(5){
+animation:textmove  3s 1 linear;
+}
+
+.rightinname h2:nth-child(6){
+padding-left:2%;
+animation:textmove  3.5s 1 linear;
+}
+
+.rightinname h2:nth-child(7){
+animation:textmove  4s 1 linear;
+}
+
+.rightinname h2:nth-child(8){
+animation:textmove  4.5s 1 linear;
+}
+
+.rightinname h2:nth-child(9){
+animation:textmove  5s 1 linear;
+}
+
+.rightinname h2:nth-child(10){
+animation:textmove  5.5s 1 linear;
+}
+
+@keyframes textmove {
+0%{transform:translatex(200px);}
+30%{transform:translatex(0px);}
+60%{transform:translatey(-20px);}
+80%{transform:translatey(0px);}
+90%{transform:translatey(20px);}
+100%{transform:translatey(0px);}
+}
+
+@media screen and (max-width:576px){
+
+.overall{
+height:100vh;
+width:100vw;
+
+}
+.container{
+height:150%;
+width:100%;
+flex-direction:column-reverse;
+}
+.img,.right{
+height:50%;
+width:100%;
+
+}
+}
+
+@media (min-width:577px) and (max-width:767px){
+.overall{
+height:100vh;
+width:100vw;
+
+}
+.container{
+height:150%;
+width:100%;
+flex-direction:column-reverse;
+}
+.img,.right{
+height:50%;
+width:100%;
+
+}
+}
+
+
+
+
+</style>
+</head>
+<body>
+<div class="overall">
+<h1>About</h1>
+
+<div class="container">
+
+<div class="img">
+
+
+<img src="./images/myphoto.jpg"/>
+<div class="left">Photo <br>over here</div>
+
+</div>
+
+
+
+<div class="right">
+
+<div class="rightinname">
+<h2>R</h2>
+<h2>a</h2>
+<h2>m</h2>
+<h2>y</h2>
+<h2>a</h2>
+<h2>S</h2>
+<h2>e</h2>
+<h2>k</h2>
+<h2>a</h2>
+<h2>r</h2>
+</div>
+<p>Am a Front-End Developer candidate builds the user-facing parts of websites/apps, requiring skills in HTML, CSS, JavaScript, and frameworks (React, Vue), translating designs into responsive, interactive UIs, ensuring cross-browser compatibility, optimizing performance, and collaborating with designers/back-end teams for seamless user experiences, focusing on quality code, accessibility, and modern web standards. </p>
+
+</div>
+</div>
+
+
+</div>
+
+</body>
+</html>

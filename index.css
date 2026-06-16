@@ -1,0 +1,302 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+.overall{
+font-family:calibri;
+width:100vw;
+height:100vh;
+overflow:auto;
+background:black;
+}
+
+.header{
+position:fixed;
+width:100%;
+height:10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:10;
+}
+
+.logo{
+width:50%;
+height:100%;
+padding-left:5%;
+text-decoration:none;
+display:flex;
+align-items:center;
+position:relative;
+background:black;
+}
+
+.logo h1{
+
+background:linear-gradient(to right,#084C43,yellow,#084C43);
+color:transparent;
+background-clip:text;
+-webkit-background-clip:text;
+background-size:150%;
+font-family:Rubik Gemstones;
+
+font-size:2.5rem;
+animation:gradient-animation 3s linear infinite;
+}
+
+@keyframes gradient-animation{
+0% {background-position:0% center;}
+100% {background-position:150% center;}
+}
+
+
+
+.navbar{
+width:50%;
+height:100%;
+background:black;
+display:flex;
+justify-content:space-evenly;
+align-items:center;
+position:relative;
+}
+
+.navbar a{
+font-size:1.2rem;
+text-decoration:none;
+color:yellow;
+font-family:Archivo Narrow;
+}
+
+.navbar a::before{
+content:'';
+position:absolute;
+bottom:0;
+width:0;
+border-bottom-style:dotted;
+border-bottom-width:7px;
+border-bottom-color:yellow;
+transition:1.5s;
+}
+.navbar a:hover::before{
+width:7.8%;
+}
+.navbar a:nth-child(3):hover::before{
+width:5%;
+}
+.navbar a:nth-child(4):hover::before{
+width:8.8%;
+}
+
+.navbar i{
+color:yellow;
+display:none;
+}
+
+.navbar>i>.hidenbox{
+height:180px;
+width:150px;
+border:2px solid blue; 
+position:absolute;
+right:20px;
+line-height:1.5em;
+display:none;
+}
+
+.navbar:has( i:hover) .hidenbox{
+display:block;
+}
+
+.navbar>i>.hidenbox>ul li{
+list-style-type:none;
+font-size:10px;
+
+}
+
+.navbar>i>.hidenbox>ul a{
+text-decoration:none;
+}
+.home{
+width:100%;
+height:89%;
+margin-top:4.6%;
+display:flex;
+}
+
+.homepageleft{
+width:50%;
+height:100%;
+padding-top:10%;
+padding-left:10%;
+color:yellow;
+
+}
+.homepageleft>h2{
+line-height:2;
+font-size:2rem;
+font-family:Share Tech;
+animation:dropfromtop 1 1s linear ;
+}
+
+@keyframes dropfromtop {
+0%{
+transform:translatey(-100px);}
+100%{
+transform:translatey(0px);
+}
+}
+
+.homepageleft>p{
+animation:dropfromleft 1 1s linear ;
+font-family:Ubuntu;
+line-height:1.8;
+text-align:justify;
+}
+@keyframes dropfromleft{
+0%{transform:translatex(-100px);}
+100%{transform:translatex(0px);}
+}
+
+.homepageleft a{
+text-decoration:none;
+color:yellow;
+font-family:Permanent Marker;
+border:1px solid yellow;
+border-radius:10px;
+overflow:hidden;
+display:inline-block;
+height:10%;
+width:25%;
+margin-right:5%;
+padding-top:1.5%;
+padding-left:5%;
+position:relative;
+z-index:1;
+}
+
+.photopageright{
+width:50%;
+height:100%;
+}
+
+.photopageright img{
+border-top:10px double yellow;
+border-bottom:10px groove yellow;
+border-right:10px dotted yellow;
+border-left:10px dashed yellow;
+background:black;
+margin-top:30%;
+margin-left:35%; 
+
+
+transition:3s;
+border-radius:50%;
+animation:zoom 2s infinite linear alternate;
+animation-fill-mode:forwards;
+}
+@keyframes zoom{
+0%{transform:scale(1);}
+100%{transform:scale(2.5);}
+}
+
+.homepageleft a::before{
+content:'';
+position:absolute;
+left:0;
+top:0;
+width:0;
+height:100%;
+background:skyblue;
+transition:3s;
+z-index:-1;
+}
+
+.homepageleft a:hover::before{
+width:100%;
+}
+
+
+
+
+
+@media screen and (max-width:576px){
+
+.overall{
+height:100vh;
+width:100vw;
+}
+.home{
+height:150%;
+width:100%;
+flex-direction:column;
+}
+.homepageleft,.photopageright{
+width:100%;
+height:50%;
+}
+.homepageleft a{
+height:9%;
+width:25%;
+}
+.navbar>a{
+display:none;
+}
+.navbar>i>.hiddenbox li a{
+display:block;
+}
+
+.navbar a:hover::before{
+display:none;
+}
+
+.navbar i {
+display:block;
+position:absolute;
+right:0;
+font-size:1.6rem;
+}
+}
+
+
+
+
+@media (min-width:577px) and (max-width:767px){
+
+.overall{
+height:100vh;
+width:100vw;
+}
+.home{
+height:150%;
+width:100%;
+flex-direction:column-reverse;
+}
+.homepageleft,.photopageright{
+width:100%;
+height:50%;
+}
+.homepageleft a{
+height:8%;
+width:25%;
+padding-top:0;
+}
+.navbar>a{
+display:none;
+}
+
+
+.navbar>i>.hiddenbox li a{
+display:block;
+}
+.navbar a:hover::before{
+display:none;
+}
+.navbar i{
+display:block;
+position:absolute;
+right:0;
+font-size:1.6rem;
+}
+}

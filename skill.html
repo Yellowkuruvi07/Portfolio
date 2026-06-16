@@ -1,0 +1,224 @@
+<!doctype html>
+<html>
+<head>
+<title>skill</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Permanent+Marker&family=Rubik+Gemstones&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Permanent+Marker&family=Rubik+Gemstones&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+.overall{
+height:100vh;
+width:100vw;
+background:black;
+color:yellow;
+
+}
+
+h1{
+height:10%;
+width:100%;
+font-family:Orbitron;
+text-align:center;
+padding-top:1%;
+animation:lighting 2s infinite linear alternate;
+}
+
+@keyframes lighting{
+
+0%{ opacity:0.5;color:transparent;}
+
+100%{ opacity:1;color:yellow;}
+
+}
+.parent{
+height:90%;
+width:100%;
+
+}
+
+
+.container{
+height:45%;
+width:100%;
+display:flex;
+gap:0.8%;
+ 
+}
+.container2{
+height:45%;
+width:100%;
+display:flex;
+gap:0.8%;
+
+margin-top:.2%;
+}
+
+.html,.css,.bootstrap,.react,.mango,.java{
+height:100%;
+width:31.7%;
+border:4px double yellow;
+border-radius:1rem;
+margin-left:0.5%;
+position:relative;
+}
+
+.react,.mango,.java{
+margin-top:1%;
+}
+
+button{
+position:absolute;
+bottom:1%;
+height:15%;
+width:50%;
+margin-left:20%;
+background:transparent;
+outline:none;
+border-color:red;
+border-width:5px;
+border-style:groove;
+border-radius:8px;
+font-family:Science Gothic;
+color:yellow;
+
+animation:border .2s infinite linear alternate;
+}
+
+@keyframes border{
+0%{ border-left-style:dashed;border-left-color:yellow;border-left-width:5px;}
+
+25%{  border-top-style:groove;border-top-color:green;border-top-width:5px;}
+
+50%{ border-right-style:double;border-right-color:yellow;border-right-width:5px;}
+
+75%{ border-bottom-style:dottedd;border-bottom-color:blue;border-bottom-width:5px;}
+
+100%{ border-left-style:dashed;border-left-color:black;border-left-width:5px;}
+}
+
+button:hover{
+
+transform:scale(1.5);
+border-style:groove;
+border-color:green;
+background:black;
+
+}
+img{
+height:40%;
+width:40%;
+position:absolute;
+top:8%;
+left:27%;
+animation:rotate 3s 1 linear ;
+animation-fill-mode:forwards;
+}
+
+@keyframes rotate{
+0%{height:10%;width:10%;}
+100%{height:60%;width:40%;
+transform:rotatey(360deg);
+box-shadow:10px 10px 30px yellow,-10px -10px 30px yellow;}
+}
+
+
+@media screen and (max-width:576px){
+
+.overall{
+height:100vh;
+width:100vw;
+overflow:auto;
+}
+
+.parent{
+height:100%;
+display:flex;
+}
+.container,.container2{
+
+height:100%;
+width:50%;
+flex-direction:column;
+}
+.html,.css,.bootstrap,.react,.mango,.java{
+width:100%;
+height:30%;
+}
+}
+@media (min-width:577px) and (max-width:767px){
+
+.overall{
+height:100vh;
+width:100vw;
+overflow:auto;
+}
+
+.parent{
+height:100%;
+display:flex;
+}
+.container,.container2{
+
+height:100%;
+width:50%;
+flex-direction:column;
+}
+.html,.css,.bootstrap,.react,.mango,.java{
+width:100%;
+height:30%;
+}
+}
+
+
+</style>
+</head>
+<body>
+<div class="overall">
+<h1>Skill</h1>
+
+<div class="parent">
+<div class="container">
+
+<div class="html">
+<img src="./images/html5.png" style="border-radius:2rem;" />
+<button>HTMl</button>
+</div>
+<div class="css">
+<img src="./images/css.png" style="border-radius:2rem;"/>
+<button>CSS</button>
+</div>
+<div class="bootstrap">
+<img src="./images/bootstrap.jpg" style="border-radius:2rem;"/>
+<button>Bootstrap</button>
+</div>
+</div>
+
+<div class="container2">
+<div class="react">
+<img src="./images/react.png" style="border-radius:2rem;" />
+<button>React</button>
+</div>
+<div class="mango">
+<img src="./images/mango db.png" style="border-radius:2rem;"/>
+<button>Mango DJ</button>
+</div>
+<div class="java">
+<img src="./images/java.png" style="border-radius:2rem;" />
+<button>Java Script</button>
+</div>
+
+</div>
+</div>
+
+
+</div>
+</body>
+</html>
